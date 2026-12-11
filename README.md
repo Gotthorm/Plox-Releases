@@ -1,8 +1,11 @@
 # Plox Releases
 
-Builds of Plox, a home media server and the apps that stream and play its movies and TV shows.
-Download them from [Releases](../../releases); [CHANGELOG.md](CHANGELOG.md) lists what changed in
-each version.
+Builds of the Plox client apps, which connect to a Plox server to browse, stream, download and
+play its movies and TV shows. Download them from [Releases](../../releases);
+[CHANGELOG.md](CHANGELOG.md) lists what changed in each version.
+
+Every file here is a client: none of them is the server, and nothing here runs one. To use the
+apps you need an account on a Plox server, from that server's administrator.
 
 | File&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | For |
 |---|---|
@@ -12,6 +15,12 @@ each version.
 | `Plox-<version>-ios-arm64.ipa` | iPhone and iPad, signed ad hoc: install with a sideloading tool |
 
 A client and its server must speak the same protocol: when a release says both must be updated,
-update the server too. `SHA256SUMS` in each release holds the files' checksums.
+the server needs updating too, or the app will say so when it connects. `SHA256SUMS` in each
+release holds the files' checksums.
+
+## The server
+
+The Plox server and its tools are not published here. Send inquiries about them to
+[gotthorm@gmail.com](mailto:gotthorm@gmail.com).
 
 The source code is not public. These files are published automatically by the build.
