@@ -3,6 +3,18 @@
 What changed in each version of the Plox apps, newest first. Download the latest from
 https://gotthorm.github.io/Plox-Releases/.
 
+## [5.0.8] - 2026-12-11
+
+- No changes to the apps.
+
+## [5.0.7] - 2026-12-10
+
+- The home screen shows Browse Movies before TV Shows.
+
+## [5.0.6] - 2026-12-10
+
+- No changes to the apps.
+
 ## [5.0.5] - 2026-12-10
 
 - Android: the app is built optimised, as on the other platforms, so it is faster and its download
