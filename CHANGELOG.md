@@ -3,6 +3,15 @@
 What changed in each version of the Plox apps, newest first. Download the latest from
 https://gotthorm.github.io/Plox-Releases/.
 
+## [5.0.5] - 2026-12-10
+
+- Android: the app is built optimised, as on the other platforms, so it is faster and its download
+  is about 18 MB smaller.
+
+## [5.0.4] - 2026-12-10
+
+- No changes to the apps: a fix to the build's tests.
+
 ## [5.0.3] - 2026-12-09
 
 - iOS app on Apple silicon Macs: sound now plays (5.0.1 stopped the crash but played silence).
