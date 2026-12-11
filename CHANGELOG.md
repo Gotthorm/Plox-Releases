@@ -1,8 +1,7 @@
 # Changelog
 
-Each version's section is published as the notes of its release in
-[Plox-Releases](https://github.com/Gotthorm/Plox-Releases). Add a section for every new version
-(`## [x.y.z] - YYYY-MM-DD`, newest first): CI releases a version only once it has one.
+What changed in each version of the Plox apps, newest first. Download the latest from
+https://gotthorm.github.io/Plox-Releases/.
 
 ## [5.0.3] - 2026-12-09
 

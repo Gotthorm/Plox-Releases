@@ -1,0 +1,70 @@
+name: pages
+
+# Publishes the download page: the client apps of one Plox build, with the changelog. Claude_Plox's
+# CI starts it (a repository_dispatch "publish" with the version and its run id) once a new version
+# has built; it can also be run by hand. Only the latest version is kept.
+on:
+  repository_dispatch:
+    types: [publish]
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Plox version (x.y.z)
+        required: true
+      run_id:
+        description: The Claude_Plox CI run that built it
+        required: true
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-24.04
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    env:
+      VERSION: ${{ github.event.client_payload.version || inputs.version }}
+      RUN_ID: ${{ github.event.client_payload.run_id || inputs.run_id }}
+    steps:
+      - name: Check the inputs
+        run: |
+          [[ "$VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || { echo "::error::bad version '$VERSION'"; exit 1; }
+          [[ "$RUN_ID" =~ ^[0-9]+$ ]] || { echo "::error::bad run id '$RUN_ID'"; exit 1; }
+
+      - uses: actions/checkout@v7
+
+      # Needs ARTIFACTS_TOKEN: a fine-grained token with Actions: read on Gotthorm/Claude_Plox.
+      - uses: actions/download-artifact@v8
+        with:
+          github-token: ${{ secrets.ARTIFACTS_TOKEN }}
+          repository: Gotthorm/Claude_Plox
+          run-id: ${{ env.RUN_ID }}
+          pattern: plox-{windows-x64,macos-arm64,android-arm64,ios-arm64}
+          path: artifacts
+
+      - name: Build the page
+        run: |
+          mkdir _site
+          (cd artifacts/plox-windows-x64 && zip -q -r "../../_site/Plox-$VERSION-windows-x64.zip" .)
+          cp artifacts/plox-macos-arm64/plox-macos.zip "_site/Plox-$VERSION-macos-arm64.zip"
+          cp artifacts/plox-android-arm64/*.apk "_site/Plox-$VERSION-android-arm64.apk"
+          cp "artifacts/plox-ios-arm64/Plox-$VERSION.ipa" "_site/Plox-$VERSION-ios-arm64.ipa"
+          python3 -I site/build.py --version "$VERSION" --changelog CHANGELOG.md --site _site
+          ls -l _site
+
+      - uses: actions/configure-pages@v6
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+
+      - id: deployment
+        uses: actions/deploy-pages@v5
