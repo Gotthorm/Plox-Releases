@@ -16,7 +16,7 @@ A client and its server must speak the same protocol: when a release says both m
 the server needs updating too, or the app will say so when it connects. `SHA256SUMS` in each
 release holds the files' checksums.
 
-## The server
+## The Server
 
 The Plox server and its tools are not published here. Send inquiries about them to
 [plox.admin@gmail.com](mailto:plox.admin@gmail.com).
