@@ -4,7 +4,7 @@ Builds of Plox, a home media server and the apps that stream and play its movies
 Download them from [Releases](../../releases); [CHANGELOG.md](CHANGELOG.md) lists what changed in
 each version.
 
-| File | For |
+| File&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | For |
 |---|---|
 | `Plox-<version>-windows-x64.zip` | Windows 10/11: unzip and run `plox_slint.exe` |
 | `Plox-<version>-macos-arm64.zip` | macOS on Apple silicon: `plox_slint.app` |
