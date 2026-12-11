@@ -1,11 +1,9 @@
 # Plox Releases
 
-Builds of the Plox client apps, which connect to a Plox server to browse, stream, download and
-play its movies and TV shows. Download them from [Releases](../../releases);
-[CHANGELOG.md](CHANGELOG.md) lists what changed in each version.
+Builds of the Plox client apps, which connect to a Plox server to 
+play movies and TV shows. Download them from [Releases](../../releases);
 
-Every file here is a client: none of them is the server, and nothing here runs one. To use the
-apps you need an account on a Plox server, from that server's administrator.
+Every file here is a client. To use the apps you need an account on a Plox server, from that server's administrator.
 
 | File&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | For |
 |---|---|
