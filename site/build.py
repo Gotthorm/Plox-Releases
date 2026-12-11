@@ -20,7 +20,7 @@ PLATFORMS = [
     ("ios-arm64.ipa", "iPhone and iPad", "Signed ad hoc: install it with a sideloading tool."),
 ]
 
-CONTACT = "gotthorm@gmail.com"
+CONTACT = "plox.admin@gmail.com"
 
 
 def Inline(text: str) -> str:

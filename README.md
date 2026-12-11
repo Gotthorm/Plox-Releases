@@ -16,6 +16,6 @@ so when it connects.
 ## The server
 
 The Plox server and its tools are not published here. Send inquiries about them to
-[gotthorm@gmail.com](mailto:gotthorm@gmail.com).
+[plox.admin@gmail.com](mailto:plox.admin@gmail.com).
 
 The source code is not public. The download page is published automatically by the build.
